@@ -7,6 +7,8 @@ These trains were originally built by Bombardier and Hartasuma, known as the Inn
 If you get 294, the first digit is the car number, while the other two would be the set number.
 Set 94, Car 2.
 ### Where do I find them?
+<details>
+  <summary><i>Click to expand</i></summary>
 Locations:
 - exterior: at each cab end (1xx or 2xx)
 ![IMG_8114](https://github.com/kwongtn/rosak_firebase/assets/111267945/a936b614-4fbf-492a-9be1-bdf00a5d1bc0)
@@ -32,6 +34,7 @@ Number assigned to each category:
 - 4-coach ART 200: 36 to 70
 - 4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
 - 4-coach Married: 87 to 91
+</details>
 
 Gallery:
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
