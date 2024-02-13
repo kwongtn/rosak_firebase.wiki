@@ -11,7 +11,10 @@ Locations:
 ![IMG_8114](https://github.com/kwongtn/rosak_firebase/assets/111267945/a936b614-4fbf-492a-9be1-bdf00a5d1bc0)
 
 - exterior: at the side of the cab end
-
+ - black colour
+![IMG_0459 - Copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/22e24eb4-f36e-4fd2-a6bc-e91f6a6a8d8a)
+ - white colour
+![IMG_9601 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/0cd11047-f754-48d9-8cc6-22a30330fdca)
 
 - interior: right side at each ends of a car
 ![IMG_0326](https://github.com/kwongtn/rosak_firebase/assets/111267945/d23bcf41-f289-4f2f-9b9a-0631e435b797)
