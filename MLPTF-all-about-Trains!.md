@@ -69,15 +69,21 @@ Set 117, Car 2.
 
 Locations:
 <details><summary>Exterior: lower side of each cab</summary>
+
 ![IMG_4203 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/f57780b2-214a-4999-8365-48efa5b99a79)
+
 </details>
 
 <details><summary>Exterior: side end of each car</summary>
+
 ![IMG_1098 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/84ab4bd3-b932-48b4-8b62-7c223bc129a9)
+
 </details>
 
 <details><summary>Interior: next to doors</summary>
+
 ![IMG_1096 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e586891-01f1-4681-be48-9fbf400c960d)
+
 </details>
 
 ### Miscellaneous:
