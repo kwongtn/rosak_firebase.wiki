@@ -192,7 +192,7 @@ Numbers for intermediate to advanced spotters.
 
 Gallery:
 
-![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/681c01bf-05e7-4d59-8add-95daa9241178)
+![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/cfec66e5-74ed-4835-a79b-378f072db26c)
 Set 302, prototype overhaul train.
 ![IMG_2881](https://github.com/kwongtn/rosak_firebase/assets/111267945/7d1272b5-bb0d-4182-8ae4-8884b3607368)
 View of the shiny, purple bogie of 302.
