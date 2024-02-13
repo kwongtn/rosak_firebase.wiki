@@ -56,3 +56,41 @@ Gallery:
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
 
 Got it? Let's find out about other lines!
+
+## MRT Kajang Line
+These trains were originally built by Siemens, known as the Inspiro series. The nickname is "Guiding Light".
+4 digits system.
+If you get 1172, the last digit is the car number, while the other three would be the set number.
+The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
+Set 117, Car 2.
+
+### Where do I find them?
+<details>
+  <summary><i>Click to expand</i></summary>
+
+Locations:
+-Exterior: lower side of each cab
+
+
+-Exterior: side end of each car
+
+
+-Interior: next to doors
+
+
+
+### Miscellaneous:
+Numbers for intermediate to advanced spotters.
+Current external liveries:
+107 - LOHAS 2022 Run by Taiwan Excellence
+124 - MPK 2022 (blue with robot)
+128 - Carhartt (TRX)
+134 - Pembangunan Nasional 2020
+140 - Red Bull
+144 - MAHA 2022
+149 - Manipal International University College
+150 - Minyak Sawit Malaysia
+154 - Samsung Galaxy S24
+
+</details>
+
