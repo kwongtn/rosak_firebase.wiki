@@ -191,8 +191,7 @@ Numbers for intermediate to advanced spotters.
 - Generation 4 would be the remaining 30 trains. Ie.: 421 to 450.
 
 Gallery:
-
-![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/cfec66e5-74ed-4835-a79b-378f072db26c)
+![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/2d301ebf-7b1f-43b6-9b8b-f6abbd7411cf)
 Set 302, prototype overhaul train.
 ![IMG_2881](https://github.com/kwongtn/rosak_firebase/assets/111267945/7d1272b5-bb0d-4182-8ae4-8884b3607368)
 View of the shiny, purple bogie of 302.
