@@ -72,6 +72,7 @@ Locations:
 <details><summary>Exterior: lower side of each cab</summary>
 
 ![IMG_4203 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/f57780b2-214a-4999-8365-48efa5b99a79)
+The 3 digits are immediately the set number. Here it's set 146.
 
 </details>
 
@@ -117,12 +118,15 @@ Set 236, Car 3.
 Locations:
 <details><summary>Exterior: lower side of each cab</summary>
 
-
+![IMG_3100 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/fdce3570-1a5d-4430-880f-01bbb6ffe19f)
+The 3 digits are immediately the set number. Here it's set 227.
 
 </details>
 
 <details><summary>Exterior: side end of each car</summary>
 
+![IMG_7786](https://github.com/kwongtn/rosak_firebase/assets/111267945/5df20c9f-2dca-4a42-8fda-4b0ea2c77cd2)
+![IMG_2268 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/cae237ab-7ebd-46e2-a548-de473e87ca02)
 ![IMG_2206](https://github.com/kwongtn/rosak_firebase/assets/111267945/89823869-df22-461a-b519-2f04e2aa2e73)
 
 </details>
@@ -142,6 +146,7 @@ Current sets with advertisements:
 - 204 - Livery and Interior: Samsung Galaxy S24
 
 Gallery:
+![IMG_3099 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/54712a7b-5505-4a3c-b056-114eb6758acc)
 ![IMG_8009](https://github.com/kwongtn/rosak_firebase/assets/111267945/811d14ed-e491-4577-8313-20c885396ea9)
 Preview of MRT Putrajaya Line Phase 1
 
