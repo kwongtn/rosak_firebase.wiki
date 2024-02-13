@@ -83,6 +83,7 @@ Locations:
 <details><summary>Interior: next to doors</summary>
 
 ![IMG_1096 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e586891-01f1-4681-be48-9fbf400c960d)
+![IMG_0083](https://github.com/kwongtn/rosak_firebase/assets/111267945/e15639d2-b11b-418c-8326-668c6b228d0c)
 
 </details>
 
