@@ -58,11 +58,12 @@ Gallery:
 Got it? Let's find out about other lines!
 
 ## MRT Kajang Line
-These trains were originally built by Siemens, known as the Inspiro series. The nickname is "Guiding Light".
+- These trains were originally built by Siemens, known as the Inspiro series. The nickname is "Guiding Light".
 4 digits system.
 If you get 1172, the last digit is the car number, while the other three would be the set number.
-The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
 Set 117, Car 2.
+
+- The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
 
 ### Where do I find them?
 <details>
