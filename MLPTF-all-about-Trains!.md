@@ -10,11 +10,20 @@ Locations:
 - exterior: at each cab end (1xx or 2xx)
 ![IMG_8114](https://github.com/kwongtn/rosak_firebase/assets/111267945/a936b614-4fbf-492a-9be1-bdf00a5d1bc0)
 
+- exterior: at the side of the cab end
+
+
 - interior: right side at each ends of a car
-- interior: labels at wheelchair bays
+![IMG_0326](https://github.com/kwongtn/rosak_firebase/assets/111267945/d23bcf41-f289-4f2f-9b9a-0631e435b797)
+
+- interior: labels at wheelchair bays or intercom
+![IMG_0332](https://github.com/kwongtn/rosak_firebase/assets/111267945/11dca14d-e5cb-450b-a398-da319bb3c456)
+
 - interior: next to some doors
 
+
 Gallery:
+![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
 
 
 Got it? Let's find out about other lines!
