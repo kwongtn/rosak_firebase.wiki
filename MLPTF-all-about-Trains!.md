@@ -42,7 +42,7 @@ Locations:
 
 </details>
 
-### Miscellaneous:
+### Miscellaneous
 
 Numbers for intermediate to advanced spotters.
 Number assigned to each category:
@@ -87,18 +87,19 @@ Locations:
 
 </details>
 
-### Miscellaneous:
+### Miscellaneous
+
 Numbers for intermediate to advanced spotters.
 Current external liveries:
-107 - LOHAS 2022 Run by Taiwan Excellence
-124 - MPK 2022 (blue with robot)
-128 - Carhartt (TRX)
-134 - Pembangunan Nasional 2020
-140 - Red Bull
-144 - MAHA 2022
-149 - Manipal International University College
-150 - Minyak Sawit Malaysia
-154 - Samsung Galaxy S24
+- 107 - LOHAS 2022 Run by Taiwan Excellence
+- 124 - MPK 2022 (blue with robot)
+- 128 - Carhartt (TRX)
+- 134 - Pembangunan Nasional 2020
+- 140 - Red Bull
+- 144 - MAHA 2022
+- 149 - Manipal International University College
+- 150 - Minyak Sawit Malaysia
+- 154 - Samsung Galaxy S24
 
 Gallery:
 ![IMG_4919](https://github.com/kwongtn/rosak_firebase/assets/111267945/36c82b91-2c8c-45f1-8788-3d7a05f52321)
