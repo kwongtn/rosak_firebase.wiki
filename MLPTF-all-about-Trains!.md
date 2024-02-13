@@ -1,46 +1,58 @@
 Welcome to the Trains wiki! Here you will find how to take note of trainsets and even their coach/car numbers!
 
 # RapidKL services
+
 ## LRT Kelana Jaya Line
+
 These trains were originally built by Bombardier and Hartasuma, known as the Innovia series.
 3 digits system.
 If you get 294, the first digit is the car number, while the other two would be the set number.
 Set 94, Car 2.
+
 ### Where do I find them?
-<details>
-  <summary><i>Click to expand</i></summary>
 
 Locations:
-- exterior: at each cab end (1xx or 2xx)
+
+<details><summary>exterior: at each cab end (1xx or 2xx)</summary>
+
 ![IMG_8114](https://github.com/kwongtn/rosak_firebase/assets/111267945/a936b614-4fbf-492a-9be1-bdf00a5d1bc0)
 
-- exterior: at the side of the cab end
- - black colour
-![IMG_0459 - Copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/22e24eb4-f36e-4fd2-a6bc-e91f6a6a8d8a)
- - white colour
-![IMG_9601 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/0cd11047-f754-48d9-8cc6-22a30330fdca)
+</details>
 
-- interior: right side at each ends of a car
+<details><summary>exterior: at the side of the cab end</summary>
+
+- black colour
+  ![IMG_0459 - Copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/22e24eb4-f36e-4fd2-a6bc-e91f6a6a8d8a)
+- white colour
+  ![IMG_9601 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/0cd11047-f754-48d9-8cc6-22a30330fdca)
+
+</details>
+
+<details><summary>interior: right side at each ends of a car</summary>
+
 ![IMG_0326](https://github.com/kwongtn/rosak_firebase/assets/111267945/d23bcf41-f289-4f2f-9b9a-0631e435b797)
 
-- interior: labels at wheelchair bays or intercom
+</details>
+<details><summary>interior: labels at wheelchair bays or intercom</summary>
+
 ![IMG_0332](https://github.com/kwongtn/rosak_firebase/assets/111267945/11dca14d-e5cb-450b-a398-da319bb3c456)
 
-- interior: next to some doors
+</details>
+<details><summary>interior: next to some doors
+
+</details>
 
 ### Miscellaneous:
+
 Numbers for intermediate to advanced spotters.
 Number assigned to each category:
+
 - 2-coach: 02 to 23 (currently as of 13 February 2024)
 - 4-coach ART 200: 36 to 70
 - 4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
 - 4-coach Married: 87 to 91
-</details>
 
 Gallery:
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
 
-
 Got it? Let's find out about other lines!
-
-
