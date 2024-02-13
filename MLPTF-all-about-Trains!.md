@@ -2,6 +2,7 @@ Welcome to the Trains wiki! Here you will find how to take note of trainsets and
 
 # RapidKL services
 ## LRT Kelana Jaya Line
+These trains were originally built by Bombardier and Hartasuma, known as the Innovia series.
 3 digits system.
 If you get 294, the first digit is the car number, while the other two would be the set number.
 Set 94, Car 2.
@@ -24,6 +25,13 @@ Locations:
 
 - interior: next to some doors
 
+### Miscellaneous:
+Numbers for intermediate to advanced spotters.
+Number assigned to each category:
+2-coach: 02 to 23 (currently as of 13 February 2024)
+4-coach ART 200: 36 to 70
+4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
+4-coach Married: 87 to 91
 
 Gallery:
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
