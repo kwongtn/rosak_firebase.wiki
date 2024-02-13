@@ -28,10 +28,10 @@ Locations:
 ### Miscellaneous:
 Numbers for intermediate to advanced spotters.
 Number assigned to each category:
-2-coach: 02 to 23 (currently as of 13 February 2024)
-4-coach ART 200: 36 to 70
-4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
-4-coach Married: 87 to 91
+- 2-coach: 02 to 23 (currently as of 13 February 2024)
+- 4-coach ART 200: 36 to 70
+- 4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
+- 4-coach Married: 87 to 91
 
 Gallery:
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
