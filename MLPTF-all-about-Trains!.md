@@ -41,6 +41,9 @@ Locations:
 </details>
 <details><summary>interior: next to some doors
 
+![IMG_4187 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/61b8c410-d728-459e-b13c-99696b022e99)
+Here, just take the 3 digit number (190 - Set 90, Car 1). The rest would be used by staff or for those with expertise. Please ignore that to avoid confusion.
+
 </details>
 
 ### Miscellaneous
@@ -157,8 +160,33 @@ Preview of MRT Putrajaya Line Phase 1
 - The first digit is the generation number, which may either be 3 or 4. The middle digits are the set number. Again, for convenience, all three would be identified as the set number. If you see 4321, it is Set 432, Car 1.
 - There are 50 trains in total.
 
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: Lower part of the cab</summary>
+
+![IMG_9177](https://github.com/kwongtn/rosak_firebase/assets/111267945/f284020d-e60f-4522-93bf-249c41399ff9)
+
+</details>
+
+<details><summary>Exterior: alternating side end of each car (the numbers come in pairs)</summary>
+
+![IMG_0212 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/f15c59f4-75c2-4032-8252-c83a1c579dde)
+![IMG_3500](https://github.com/kwongtn/rosak_firebase/assets/111267945/e557a3fa-e32c-46a7-aa31-9c27edc1facd)
+Set 431 with retrofitted set number stickers on livery
+
+</details>
+
+<details><summary>Interior: at top of each connecting gangway</summary>
+
+![IMG_3827](https://github.com/kwongtn/rosak_firebase/assets/111267945/e5acb64b-fc89-4445-9119-deaf7ec7a947)
+
+</details>
+
 ### Miscellaneous
 
 Numbers for intermediate to advanced spotters.
 - Generation 3 would be the first 20 trains. This would mean Sets 3xx are from 301 to 320.
 - Generation 4 would be the remaining 30 trains. Ie.: 421 to 450.
+
+Gallery:
