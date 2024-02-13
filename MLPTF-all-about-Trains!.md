@@ -64,6 +64,7 @@ If you get 1172, the last digit is the car number, while the other three would b
 Set 117, Car 2.
 
 - The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
+- There are 58 trains in total.
 
 ### Where do I find them?
 
@@ -104,5 +105,44 @@ Current external liveries:
 Gallery:
 ![IMG_4919](https://github.com/kwongtn/rosak_firebase/assets/111267945/36c82b91-2c8c-45f1-8788-3d7a05f52321)
 
+## MRT Putrajaya Line
+- These trains were originally built by Hyundai, known as the Rotem series. The nickname is "Ducky". Some address them as Platypus.
+- 4 digits system. Twins with MRT Kajang Line. If you get 2363, the last digit is the car number, while the other three would be the set number.
+Set 236, Car 3.
+- The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
+- There are 49 trains in total.
+
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: lower side of each cab</summary>
+
+
+
+</details>
+
+<details><summary>Exterior: side end of each car</summary>
+
+![IMG_2206](https://github.com/kwongtn/rosak_firebase/assets/111267945/89823869-df22-461a-b519-2f04e2aa2e73)
+
+</details>
+
+<details><summary>Interior: next to doors</summary>
+
+![IMG_7404](https://github.com/kwongtn/rosak_firebase/assets/111267945/fb5a51a6-26cc-43f1-b8dd-26f9ddbb14b5)
+![IMG_2288](https://github.com/kwongtn/rosak_firebase/assets/111267945/62a90cef-aad4-4db6-a141-c41e4a50bad8)
+
+</details>
+
+### Miscellaneous
+
+Numbers for intermediate to advanced spotters.
+Current sets with advertisements:
+- 202 - Interior: Usanita Mall and their branch of Amber
+- 204 - Livery and Interior: Samsung Galaxy S24
+
+Gallery:
+![IMG_8009](https://github.com/kwongtn/rosak_firebase/assets/111267945/811d14ed-e491-4577-8313-20c885396ea9)
+Preview of MRT Putrajaya Line Phase 1
 
 
