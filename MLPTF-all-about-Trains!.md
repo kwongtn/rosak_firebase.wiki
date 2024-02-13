@@ -66,19 +66,19 @@ Set 117, Car 2.
 - The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
 
 ### Where do I find them?
-<details>
-  <summary><i>Click to expand</i></summary>
 
 Locations:
--Exterior: lower side of each cab
+<details><summary>Exterior: lower side of each cab</summary>
+![IMG_4203 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/f57780b2-214a-4999-8365-48efa5b99a79)
+</details>
 
+<details><summary>Exterior: side end of each car</summary>
+![IMG_1098 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/84ab4bd3-b932-48b4-8b62-7c223bc129a9)
+</details>
 
--Exterior: side end of each car
-
-
--Interior: next to doors
-
-
+<details><summary>Interior: next to doors</summary>
+![IMG_1096 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e586891-01f1-4681-be48-9fbf400c960d)
+</details>
 
 ### Miscellaneous:
 Numbers for intermediate to advanced spotters.
@@ -93,5 +93,8 @@ Current external liveries:
 150 - Minyak Sawit Malaysia
 154 - Samsung Galaxy S24
 
-</details>
+Gallery:
+![IMG_4919](https://github.com/kwongtn/rosak_firebase/assets/111267945/36c82b91-2c8c-45f1-8788-3d7a05f52321)
+
+
 
