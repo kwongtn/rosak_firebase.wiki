@@ -4,10 +4,11 @@ Welcome to the Trains wiki! Here you will find how to take note of trainsets and
 
 ## LRT Kelana Jaya Line
 
-These trains were originally built by Bombardier and Hartasuma, known as the Innovia series.
-3 digits system.
+- These trains were originally built by Bombardier and Hartasuma, known as the Innovia series.
+- 3 digits system.
 If you get 294, the first digit is the car number, while the other two would be the set number.
 Set 94, Car 2.
+- There are at most 4 cars, so the first digit should only be up to 4xx.
 
 ### Where do I find them?
 
@@ -62,9 +63,8 @@ Got it? Let's find out about other lines!
 4 digits system.
 If you get 1172, the last digit is the car number, while the other three would be the set number.
 Set 117, Car 2.
-
 - The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
-- There are 58 trains in total.
+- There are 58 trains in total. Each train only has 4 cars, so the last digit should be at most 4.
 
 ### Where do I find them?
 
@@ -111,7 +111,7 @@ Gallery:
 - 4 digits system. Twins with MRT Kajang Line. If you get 2363, the last digit is the car number, while the other three would be the set number.
 Set 236, Car 3.
 - The middle two digits would be the set number, while the first digit would be the generation number. For convenience of identification, all 3 digits are counted as the set number.
-- There are 49 trains in total.
+- There are 49 trains in total. Each train only has 4 cars, so the last digit should be at most 4.
 
 ### Where do I find them?
 
@@ -150,4 +150,15 @@ Gallery:
 ![IMG_8009](https://github.com/kwongtn/rosak_firebase/assets/111267945/811d14ed-e491-4577-8313-20c885396ea9)
 Preview of MRT Putrajaya Line Phase 1
 
+## LRT Ampang and Sri Petaling Lines
+- These trains were originally built by CSR (now CRRC), known as the Zhuzhou LRV series. The nickname is "AMY".
+- AMYs are 6 cars in length, unlike the other lines.
+- Also 4 digits system. Just like MRT Kajang Line and MRT Putrajaya Line, the last digit is the car number, up to the number 6.
+- The first digit is the generation number, which may either be 3 or 4. The middle digits are the set number. Again, for convenience, all three would be identified as the set number. If you see 4321, it is Set 432, Car 1.
+- There are 50 trains in total.
 
+### Miscellaneous
+
+Numbers for intermediate to advanced spotters.
+- Generation 3 would be the first 20 trains. This would mean Sets 3xx are from 301 to 320.
+- Generation 4 would be the remaining 30 trains. Ie.: 421 to 450.
