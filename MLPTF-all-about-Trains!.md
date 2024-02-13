@@ -57,7 +57,7 @@ Number assigned to each category:
 - 4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
 - 4-coach Married: 87 to 91
 
-Gallery:
+### Gallery
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
 
 Got it? Let's find out about other lines!
@@ -107,7 +107,7 @@ Current external liveries:
 - 150 - Minyak Sawit Malaysia
 - 154 - Samsung Galaxy S24
 
-Gallery:
+### Gallery
 ![IMG_4919](https://github.com/kwongtn/rosak_firebase/assets/111267945/36c82b91-2c8c-45f1-8788-3d7a05f52321)
 
 ## MRT Putrajaya Line
@@ -149,7 +149,7 @@ Current sets with advertisements:
 - 202 - Interior: Usanita Mall and their branch of Amber
 - 204 - Livery and Interior: Samsung Galaxy S24
 
-Gallery:
+### Gallery
 ![IMG_3099 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/54712a7b-5505-4a3c-b056-114eb6758acc)
 ![IMG_8009](https://github.com/kwongtn/rosak_firebase/assets/111267945/811d14ed-e491-4577-8313-20c885396ea9)
 Preview of MRT Putrajaya Line Phase 1
@@ -190,7 +190,7 @@ Numbers for intermediate to advanced spotters.
 - Generation 3 would be the first 20 trains. This would mean Sets 3xx are from 301 to 320.
 - Generation 4 would be the remaining 30 trains. Ie.: 421 to 450.
 
-Gallery:
+### Gallery
 ![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/2d301ebf-7b1f-43b6-9b8b-f6abbd7411cf)
 Set 302, prototype overhaul train.
 ![IMG_2881](https://github.com/kwongtn/rosak_firebase/assets/111267945/7d1272b5-bb0d-4182-8ae4-8884b3607368)
