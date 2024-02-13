@@ -40,7 +40,7 @@ Locations:
 
 </details>
 
-<details><summary>interior: next to some doors
+<details><summary>interior: next to some doors</summary>
 
 ![IMG_4187 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/61b8c410-d728-459e-b13c-99696b022e99)
 Here, just take the 3 digit number (190 - Set 90, Car 1). The rest would be used by staff or for those with expertise. Please ignore that to avoid confusion.
@@ -192,7 +192,7 @@ Numbers for intermediate to advanced spotters.
 
 Gallery:
 
-![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/79c92f03-05b5-42af-9d9f-59e1bd7d312f)
+![IMG_2896](https://github.com/kwongtn/rosak_firebase/assets/111267945/681c01bf-05e7-4d59-8add-95daa9241178)
 Set 302, prototype overhaul train.
 ![IMG_2881](https://github.com/kwongtn/rosak_firebase/assets/111267945/7d1272b5-bb0d-4182-8ae4-8884b3607368)
 View of the shiny, purple bogie of 302.
