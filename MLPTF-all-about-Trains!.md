@@ -9,6 +9,7 @@ Set 94, Car 2.
 ### Where do I find them?
 <details>
   <summary><i>Click to expand</i></summary>
+
 Locations:
 - exterior: at each cab end (1xx or 2xx)
 ![IMG_8114](https://github.com/kwongtn/rosak_firebase/assets/111267945/a936b614-4fbf-492a-9be1-bdf00a5d1bc0)
