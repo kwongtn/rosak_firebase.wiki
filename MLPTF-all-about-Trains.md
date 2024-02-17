@@ -197,3 +197,16 @@ Numbers for intermediate to advanced spotters.
 - View of the shiny, purple bogie of 302.
 
 ## KL Monorail
+- These trains were originally built by Scomi, known as the SUTRA series. The older rolling stock known as Scomi MTrans fleet have now been retired or scrapped.
+- SUTRA trains are formed of 4 cars.
+- Also 4 digits system. Unlike the rest, the combinations are significantly different.
+- The first two digits are the set number. The other two digits are the car number. For simple identification, just identify the first two numbers. If you get 2936, it is Set 29. In official terms, RSV is added as a prefix. So it becomes RSV29.
+- There are 10 trains in total, with 9 operable, and 2 yet to be delivered (February 2024).
+- Admittedly, the numbers pasted at the cabs are not standardised on all trains, with some missing them.
+
+### Miscellaneous
+
+Numbers for intermediate to advanced spotters.
+- Trivia: RSV means Revenue Service Vehicle.
+- The set number labelling starts from 21 to avoid conflicting with the old rolling stock 01 to 12. So tentatively, we would have sets RSV21 to RSV32.
+- Each set, beginning with RSV21, actually have their car numbers added starting from 01. This addition goes on and on till the next vehicle is added. So for RSV21, you have cars 01, 02, 03, 04 (2101, 2102, 2103, 2104). So it is like a n+4 pattern for the next set. Therefore, for RSV27, you will see numbers 2725, 2726, 2727, 2728 pasted on the vehicle.
