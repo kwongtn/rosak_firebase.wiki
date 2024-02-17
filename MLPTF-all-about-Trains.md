@@ -204,6 +204,33 @@ Numbers for intermediate to advanced spotters.
 - There are 10 trains in total, with 9 operable, and 2 yet to be delivered (February 2024).
 - Admittedly, the numbers pasted at the cabs are not standardised on all trains, with some missing them.
 
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: On the cab</summary>
+
+
+
+</details>
+
+<details><summary>Exterior: side of each cab car</summary>
+
+
+
+</details>
+
+<details><summary>Interior: at top of each connecting gangway</summary>
+
+![IMG_5460](https://github.com/kwongtn/rosak_firebase/assets/111267945/c21738d2-e3e0-4fe8-ab7a-e7be61c9ddd1)
+
+</details>
+
+<details><summary>Interior: at top of some doors</summary>
+
+![IMG_5462](https://github.com/kwongtn/rosak_firebase/assets/111267945/38314ef6-ef7e-4871-8918-0ca729b8d809)
+
+</details>
+
 ### Miscellaneous
 
 Numbers for intermediate to advanced spotters.
