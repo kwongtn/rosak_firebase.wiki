@@ -237,3 +237,9 @@ Numbers for intermediate to advanced spotters.
 - Trivia: RSV means Revenue Service Vehicle.
 - The set number labelling starts from 21 to avoid conflicting with the old rolling stock 01 to 12. So tentatively, we would have sets RSV21 to RSV32.
 - Each set, beginning with RSV21, actually have their car numbers added starting from 01. This addition goes on and on till the next vehicle is added. So for RSV21, you have cars 01, 02, 03, 04 (2101, 2102, 2103, 2104). So it is like a n+4 pattern for the next set. Therefore, for RSV27, you will see numbers 2725, 2726, 2727, 2728 pasted on the vehicle.
+Hardcore Number Spotting Tip:
+<details><summary>Exterior: on the ceiling</summary>
+
+![IMG_9182](https://github.com/kwongtn/rosak_firebase/assets/111267945/1ee86412-3ee4-48e9-ba0d-6c12daa99af2)
+
+</details>
