@@ -217,7 +217,7 @@ Note: numbers may be having inconsistent fonts
 
 <details><summary>Exterior: side of each cab car</summary>
 
-
+![IMG_2577](https://github.com/kwongtn/rosak_firebase/assets/111267945/5136456f-51df-4463-975c-5d1e48c489c5)
 
 </details>
 
