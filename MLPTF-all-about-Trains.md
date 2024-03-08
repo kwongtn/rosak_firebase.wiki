@@ -209,7 +209,9 @@ Numbers for intermediate to advanced spotters.
 Locations:
 <details><summary>Exterior: On the cab</summary>
 
-
+![IMG_3999](https://github.com/kwongtn/rosak_firebase/assets/111267945/1c13f206-cd7f-45dd-bcce-e279ad53754f)
+2209 means RSV22 (difficult to see due to number being tiny)
+Note: numbers may be having inconsistent fonts
 
 </details>
 
@@ -220,6 +222,8 @@ Locations:
 </details>
 
 <details><summary>Interior: at top of each connecting gangway</summary>
+
+![IMG_9531](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e98632f-2d65-4e30-a503-35e9589e25a0)
 
 ![IMG_5460](https://github.com/kwongtn/rosak_firebase/assets/111267945/c21738d2-e3e0-4fe8-ab7a-e7be61c9ddd1)
 
