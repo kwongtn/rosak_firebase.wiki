@@ -255,23 +255,23 @@ Most rolling stock have about 4 to 5 digits to be interpreted. However, certain 
 ## Komuter
 As of 2024, all rolling stock use the C, T and M convention.
 ### Class 92
--If you see SCSXX, you already got the set, congratulations!
--If you see stuff in the format of an alphabet and 4 digits (e.g. T92xx), then please read the following: (don't worry, take your time to digest!)
--The first two digits will always be 92, because it denotes Class 92.
--Remember what we said about C, T, and M earlier? The difference between C and M is only because both are motor coaches but which M cars are not cabs.
--Why so confusing to have so many things to distinguish? Because each set were manufactured as separate electric multiple units (EMUs). Operations wise, normally these "multiples of units" would be coupled together to form a longer train. Kind of like polymerisation in chemistry, or just a combination of legos joined up to another combination.
--To separate the numbers, the numbers would end up multiplying in pairs starting with the first unit. When describing in the set number of "SCS XX", it is formed of the EMU number pairs of "x" and "x+1". Let's start with SCS01. It gives you C9201, T9201, M9201, M9202, T9202, C9202.
--So now that you know this number would increase in pairs for each "SCS", we can also obtain the set number using a simple formula:
--If the number is even, just divide it by two to get the set number; if it is odd, add 1 and then divide by two to get the same results.
--Examples: C9233 gives you SCS17, M9270 gives you SCS35.
--The C, T and M would end up looking like this in a typical Class 92 configuration in sequence: C-T-M-M-T-C
--Yes, women's coach would always be situated in the M cars.
+- If you see SCSXX, you already got the set, congratulations!
+- If you see stuff in the format of an alphabet and 4 digits (e.g. T92xx), then please read the following: (don't worry, take your time to digest!)
+- The first two digits will always be 92, because it denotes Class 92.
+- Remember what we said about C, T, and M earlier? The difference between C and M is only because both are motor coaches but which M cars are not cabs.
+- Why so confusing to have so many things to distinguish? Because each set were manufactured as separate electric multiple units (EMUs). Operations wise, normally these "multiples of units" would be coupled together to form a longer train. Kind of like polymerisation in chemistry, or just a combination of legos joined up to another combination.
+- To separate the numbers, the numbers would end up multiplying in pairs starting with the first unit. When describing in the set number of "SCS XX", it is formed of the EMU number pairs of "x" and "x+1". Let's start with SCS01. It gives you C9201, T9201, M9201, M9202, T9202, C9202.
+- So now that you know this number would increase in pairs for each "SCS", we can also obtain the set number using a simple formula:
+- If the number is even, just divide it by two to get the set number; if it is odd, add 1 and then divide by two to get the same results.
+- Examples: C9233 gives you SCS17, M9270 gives you SCS35.
+- The C, T and M would end up looking like this in a typical Class 92 configuration in sequence: C-T-M-M-T-C
+- Yes, women's coach would always be situated in the M cars.
 
 ### Classes 81 and 83
--These are the "heritage" locomotives still in use.
+- These are the "heritage" locomotives still in use.
 
 
--Trivia:
+- Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
 
 ## ETS
@@ -282,9 +282,9 @@ As of 2024, all rolling stock use the C, T and M convention.
 - 5 digits system. The first two digits denote the class number. The final three would land you the unique set number. For records purposes, we read all 5 digits. eg: 26114 denotes Class 26, Set 114, but we read it as 26114 for convenience.
 
 Trivia:
--Each locomotive may have a unique nickname (except Class 19), usually seen together with the number plate at the cab or by the side.
+- Each locomotive may have a unique nickname (except Class 19), usually seen together with the number plate at the cab or by the side.
 
 ## Intercity (East Coast and South)
 In this section, it would have locomotives haul the various passenger wagons. However, this classification is due to the presence of DMU rolling stock.
--Diesel Multiple Units (DMUs) currently only run services between Gemas and Tumpat.
--This limited service makes DMU trains very rare to be seen in service.
+- Diesel Multiple Units (DMUs) currently only run services between Gemas and Tumpat.
+- This limited service makes DMU trains very rare to be seen in service.
