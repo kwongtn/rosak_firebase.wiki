@@ -269,13 +269,28 @@ As of 2024, all rolling stock use the C, T and M convention.
 
 ### Classes 81 and 83
 - These are the "heritage" locomotives still in use.
-
+- If you see the EMUXX labels, you already got the set number yay!
+- If you see an alphabet followed by 4 digits, read the following:
+- The thing is, these usually are in 3-car configurations, so there's no M.
+- A little difference which makes it more confusing than the conventional numbering mentioned in the Class 92 section.
+- The trailer cars (T) would follow exactly the EMU set number.
+- So if we see a C car numbering, we use the formulae just like Class 92. But if it is T, you can read the set number immediately from the last two digits.
 
 - Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
 
 ## ETS
+- The Class 91s and 93s serve the line as of 2024.
+- They follow the exact same numbering system as the Class 92s.
+- Unfortunately, it is very difficult to read the numbers because the cabs do not have the numbering.
+- If you see either of the classes, just follow the method exactly like how you would read a Class 92, but replace "SCS" with "ETS".
+- Example: C9106 would give you Class 91, ETS 103. T9330 would give ETS 215.
+- Why 1 and 2 instead of 91 and 93? We don't have the answer but we can tell you that the 1XX denote Class 91, while the 2XX denote Class 93.
 
+- Miscellaneous
+1. Numbers for intermediate to advanced spotters:
+- 5 Class 91 trains supplied by Hyundai Rotem. ETS 101 to ETS 105.
+- 19 Class 93 trains. First 10 (ETS 201 to ETS 210) would be the first batch which do not have business class seats retrofitted, in a white livery. The remaining 9 (ETS 211 to ETS 219) would be the second batch, donning a red livery.
 
 ## Locomotives
 - Historic locomotives are unfortunately not possible to be tracked. However, current locomotives under our radar would be the Class 19, 23, 24, 25, 26 (Blue Tiger), and 29.
