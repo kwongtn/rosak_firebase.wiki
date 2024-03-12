@@ -326,7 +326,7 @@ This gives you ETS 213.
 ### Gallery
 ![IMG_4772](https://github.com/kwongtn/rosak_firebase/assets/111267945/ecb03ac4-9008-461f-aefe-13aafd1eaacd)
 - Class 91 ETS 101 at Ipoh station.
-![Screenshot 2024-03-12 163235](https://github.com/kwongtn/rosak_firebase/assets/111267945/d4bed3c9-d257-4503-9547-9b64e2df15e7)
+![IMG_9220](https://github.com/kwongtn/rosak_firebase/assets/111267945/47184612-1398-4287-8ace-6cccbcac11a1)
 - Class 93 variants. Generation 2 ETS 213 (left) vs Generation 1 ETS 204 (right).
 
 ## Locomotives
