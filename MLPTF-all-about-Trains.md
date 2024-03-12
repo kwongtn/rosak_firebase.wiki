@@ -307,6 +307,15 @@ As of 2024, all rolling stock use the C, T and M convention.
 - The C, T and M would end up looking like this in a typical Class 92 configuration in sequence: C-T-M-M-T-C
 - Yes, women's coach would always be situated in the M cars.
 
+#### Where do I find them?
+
+Locations:
+<details><summary>Exterior: lower side of each cab</summary>
+
+
+
+</details>
+
 ### Classes 81 and 83
 - These are the "heritage" locomotives still in use.
 - If you see the EMUXX labels, you already got the set number yay!
