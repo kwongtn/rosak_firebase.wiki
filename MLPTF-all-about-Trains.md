@@ -311,7 +311,7 @@ This gives you ETS 201.
 <details><summary>Interior: Above door windows</summary>
 
 ![IMG_4549 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/eca10631-d65e-43cc-aa18-ee5fe090759c)
-![IMG_4549 zoomed](https://github.com/kwongtn/rosak_firebase/assets/111267945/7381b545-5e3a-4e32-8612-49ba60a0f5cf)
+![IMG_4549 zoomed](https://github.com/kwongtn/rosak_firebase/assets/111267945/366c5996-bf54-4ee9-b30a-57141892e1c4)
 
 This gives you ETS 213.
 
@@ -324,7 +324,8 @@ This gives you ETS 213.
 
 
 ### Gallery
-
+![IMG_4772](https://github.com/kwongtn/rosak_firebase/assets/111267945/ecb03ac4-9008-461f-aefe-13aafd1eaacd)
+- ETS 101 at Ipoh station.
 
 ## Locomotives
 - Historic locomotives are unfortunately not possible to be tracked. However, current locomotives under our radar would be the Class 19, 23, 24, 25, 26 (Blue Tiger), and 29.
