@@ -330,7 +330,7 @@ You get SCS20.
 You get SCS21.
 </details>
 
-### Classes 81 and 83
+### Classes 81 and 83 (under construction)
 - These are the "heritage" locomotives still in use.
 - If you see the EMUXX labels, you already got the set number yay!
 - If you see an alphabet followed by 4 digits, read the following:
@@ -338,6 +338,7 @@ You get SCS21.
 - A little difference which makes it more confusing than the conventional numbering mentioned in the Class 92 section.
 - The trailer cars (T) would follow exactly the EMU set number.
 - So if we see a C car numbering, we use the formulae just like Class 92. But if it is T, you can read the set number immediately from the last two digits.
+- **VERY IMPORTANT** if for Class 83, you would use the same method to read as a Class 81. However, you need to plus 18 after the calculations are complete (complicated but this is how they label the cars)
 
 #### Where do I find them?
 
@@ -350,7 +351,17 @@ Locations:
 
 <details><summary>Exterior: Lower side of car ends</summary>
 
+![IMG_4608](https://github.com/kwongtn/rosak_firebase/assets/111267945/5ffd9a09-623c-4c26-8647-7854a44100f3)
 
+This gives EMU33.
+
+</details>
+
+<details><summary>Interior: Above the doors between cars</summary>
+
+![IMG_4631](https://github.com/kwongtn/rosak_firebase/assets/111267945/abdf32e2-114a-49b2-9438-6ea41c72bbdb)
+
+This gives EMU33.
 
 </details>
 
@@ -390,6 +401,9 @@ This gives you ETS 214.
 ![IMG_5302](https://github.com/kwongtn/rosak_firebase/assets/111267945/68da1f4a-257d-423c-8dbf-e57f2d3d842b)
 
 This gives you ETS 201.
+![IMG_4766 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/b3d339f2-140b-4521-a73d-97b406473eb3)
+
+This gives you ETS 101.
 
 </details>
 <details><summary>Interior: Above door windows</summary>
