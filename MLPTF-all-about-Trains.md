@@ -346,6 +346,7 @@ Locations:
 <details><summary>Exterior: Below windscreen of cab</summary>
 
 ![IMG_1828](https://github.com/kwongtn/rosak_firebase/assets/111267945/c17a0316-9c75-4221-935d-0e7a9c59474a)
+![IMG_0013](https://github.com/kwongtn/rosak_firebase/assets/111267945/ea1a39c7-766d-40cc-bdb8-f6a17bfbd459)
 
 </details>
 
@@ -401,6 +402,7 @@ This gives you ETS 214.
 ![IMG_5302](https://github.com/kwongtn/rosak_firebase/assets/111267945/68da1f4a-257d-423c-8dbf-e57f2d3d842b)
 
 This gives you ETS 201.
+
 ![IMG_4766 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/b3d339f2-140b-4521-a73d-97b406473eb3)
 
 This gives you ETS 101.
