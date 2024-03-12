@@ -297,6 +297,15 @@ Locations:
 <details><summary>Exterior: Lower side of each car (at a corner)</summary>
 
 ![IMG_4611 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/e89f72b0-15ce-4de3-bfb3-419b8674d97b)
+This gives you ETS 214.
+
+</details>
+
+<details><summary>Interior: Top at ends of cars</summary>
+
+![IMG_5302](https://github.com/kwongtn/rosak_firebase/assets/111267945/68da1f4a-257d-423c-8dbf-e57f2d3d842b)
+
+This gives you ETS 201.
 
 </details>
 
