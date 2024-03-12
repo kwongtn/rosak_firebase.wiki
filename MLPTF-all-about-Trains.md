@@ -289,7 +289,7 @@ You get BNG4112.
 ![IMG_8897](https://github.com/kwongtn/rosak_firebase/assets/111267945/580df343-4546-4db0-9ad4-dec30fd26c37)
 BNG4108 as Prasarana Lestari 2030 and SDG ambassador.
 
-# KTMB (under construction)
+# KTMB
 Most rolling stock have about 4 to 5 digits to be interpreted. However, certain numberings may be a little more complicated. But we're here to help! Also, please familiar yourselves with the letters C, T, and M. They mean cab, trailer and motor respectively.
 
 ## Komuter
@@ -338,6 +338,21 @@ You get SCS21.
 - A little difference which makes it more confusing than the conventional numbering mentioned in the Class 92 section.
 - The trailer cars (T) would follow exactly the EMU set number.
 - So if we see a C car numbering, we use the formulae just like Class 92. But if it is T, you can read the set number immediately from the last two digits.
+
+#### Where do I find them?
+
+Locations:
+<details><summary>Exterior: Below windscreen of cab</summary>
+
+![IMG_1828](https://github.com/kwongtn/rosak_firebase/assets/111267945/c17a0316-9c75-4221-935d-0e7a9c59474a)
+
+</details>
+
+<details><summary>Exterior: Lower side of car ends</summary>
+
+
+
+</details>
 
 #### Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
@@ -398,14 +413,14 @@ This gives you ETS 213.
 ![IMG_9220](https://github.com/kwongtn/rosak_firebase/assets/111267945/47184612-1398-4287-8ace-6cccbcac11a1)
 - Class 93 variants. Generation 2 ETS 213 (left) vs Generation 1 ETS 204 (right).
 
-## Locomotives
+## Locomotives (under construction)
 - Historic locomotives are unfortunately not possible to be tracked. However, current locomotives under our radar would be the Class 19, 23, 24, 25, 26 (Blue Tiger), and 29.
 - 5 digits system. The first two digits denote the class number. The final three would land you the unique set number. For records purposes, we read all 5 digits. eg: 26114 denotes Class 26, Set 114, but we read it as 26114 for convenience.
 
 Trivia:
 - Each locomotive may have a unique nickname (except Class 19), usually seen together with the number plate at the cab or by the side.
 
-## Intercity (East Coast and South)
+## Intercity (East Coast and South) (under construction)
 In this section, it would have locomotives haul the various passenger wagons. However, this classification is due to the presence of DMU rolling stock.
 - Diesel Multiple Units (DMUs) currently only run services between Gemas and Tumpat.
 - This limited service makes DMU trains very rare to be seen in service.
