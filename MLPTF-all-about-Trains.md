@@ -308,6 +308,14 @@ This gives you ETS 214.
 This gives you ETS 201.
 
 </details>
+<details><summary>Interior: Above door windows</summary>
+
+![IMG_4549 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/eca10631-d65e-43cc-aa18-ee5fe090759c)
+![IMG_4549 zoomed](https://github.com/kwongtn/rosak_firebase/assets/111267945/7381b545-5e3a-4e32-8612-49ba60a0f5cf)
+
+This gives you ETS 213.
+
+</details>
 
 ### Miscellaneous
 1. Numbers for intermediate to advanced spotters:
