@@ -249,6 +249,42 @@ Numbers for intermediate to advanced spotters.
 
 </details>
 
+## Extra: BRT Sunway Line
+- Say no more. Just read like a car number plate lor hurhur ~
+- The fleet mainly consists of (currently only) about 15 BYD K9 electric vehicles.
+- Generally in the format BNG XXXX. We read all 4 digits as the set number.
+
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: Below the windscreen</summary>
+
+![IMG_8894 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/c27a182f-568c-4930-ade8-5eed6eddd144)
+You get BNG4108.
+
+</details>
+
+<details><summary>Interior: Top of front area</summary>
+
+![bng4108 numberplate Shotcut_00_00_46_897 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/3e5d2d21-562e-494e-9630-4b1145235b14)
+This gives you BNG4108.
+
+</details>
+
+### Miscellaneous
+Numbers for intermediate to advanced spotters.
+- Notice so far the first digit is always 4.
+- The numbers available are 4014, 4015, 4101 to 4103, 4105 to 4113, and the odd 4204.
+- BNG4112 is VERY rare. BNG4104 needs some confirmation of its existence.
+- Additional location to see the bus set number would be the digits by the door. It generally works for most buses (exception examples: 14 would be BNG 4014 and 15 would be BNG 4015):
+<details><summary>Exterior: door</summary>
+
+![IMG_8904](https://github.com/kwongtn/rosak_firebase/assets/111267945/a2afac09-13fb-4b61-b1c0-b53fbd6220d3)
+
+You get BNG4112.
+
+</details>
+
 # KTMB (under construction)
 Most rolling stock have about 4 to 5 digits to be interpreted. However, certain numberings may be a little more complicated. But we're here to help! Also, please familiar yourselves with the letters C, T, and M. They mean cab, trailer and motor respectively.
 
