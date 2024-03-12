@@ -360,6 +360,10 @@ This gives EMU33.
 
 <details><summary>Interior: Above the doors between cars</summary>
 
+![IMG_9785 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/24ad7687-1432-4762-ac39-88b9f3e375d0)
+
+This gives EMU25.
+
 ![IMG_4631](https://github.com/kwongtn/rosak_firebase/assets/111267945/abdf32e2-114a-49b2-9438-6ea41c72bbdb)
 
 This gives EMU33.
@@ -378,6 +382,10 @@ This gives EMU33.
 - EMU05
 ![IMG_9218](https://github.com/kwongtn/rosak_firebase/assets/111267945/df58ed57-4bc2-445f-a2f3-32650fe1a582)
 - EMU13
+![NTQJ6416](https://github.com/kwongtn/rosak_firebase/assets/111267945/ca365d2a-a531-4871-a13b-f6a17dc56a35)
+- EMU40 Last Skypark service MLPTF group photo shortly before departing back to KL Sentral.
+![IMG_4670 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/ca16da0f-f934-4618-9f29-79518a572136)
+- EMU33 at Ipoh. Notice the difference between the conventional Class 83 with this livery.
 
 ## ETS
 - The Class 91s and 93s serve the line as of 2024.
