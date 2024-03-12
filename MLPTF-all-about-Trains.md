@@ -316,6 +316,20 @@ Locations:
 
 </details>
 
+<details><summary>Exterior: Lower side of each car at a corner</summary>
+
+![IMG_4543 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/a4be35dd-8424-477a-83af-384935cfe63d)
+
+You get SCS20.
+</details>
+
+<details><summary>Interior: Top at some ends of cars</summary>
+
+![IMG_9807](https://github.com/kwongtn/rosak_firebase/assets/111267945/0cece71b-ee5b-4fc7-b073-582ff93501cb)
+
+You get SCS21.
+</details>
+
 ### Classes 81 and 83
 - These are the "heritage" locomotives still in use.
 - If you see the EMUXX labels, you already got the set number yay!
@@ -328,8 +342,11 @@ Locations:
 #### Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
 2. For Class 83, 15 of the 22 units are alive. And you guessed it, why no 82? They all perished or were abandoned due to winding of the manufacturer. Class 82 was very glorious, regarded as one of the most reliable fleet...
+3. Only 5 Class 83s were retrofitted with Skypark Line (currently defunct) livery. These are: EMU23, EMU25, EMU29, EMU30, EMU33. Ironically, other Class 83s did serve the Skypark line, such as EMU40 being the last train to run on 14 February 2023.
 
 ### Gallery
+![IMG_4637 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/39bc97d0-5b08-4e01-981d-5513a8c87c05)
+- SCS04 operating as an express train to Sungai Gadut at Kajang.
 ![IMG_5791](https://github.com/kwongtn/rosak_firebase/assets/111267945/7e143f97-f619-4887-99bf-137ca5711849)
 - EMU05
 ![IMG_9218](https://github.com/kwongtn/rosak_firebase/assets/111267945/df58ed57-4bc2-445f-a2f3-32650fe1a582)
@@ -392,3 +409,6 @@ Trivia:
 In this section, it would have locomotives haul the various passenger wagons. However, this classification is due to the presence of DMU rolling stock.
 - Diesel Multiple Units (DMUs) currently only run services between Gemas and Tumpat.
 - This limited service makes DMU trains very rare to be seen in service.
+
+# ERL/KLIA Express (under construction)
+-Two types of fleets and both use the same code for set numbers.
