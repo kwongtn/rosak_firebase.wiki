@@ -310,9 +310,9 @@ As of 2024, all rolling stock use the C, T and M convention.
 #### Where do I find them?
 
 Locations:
-<details><summary>Exterior: lower side of each cab</summary>
+<details><summary>Exterior: Below windscreen of cab</summary>
 
-
+![IMG_4377](https://github.com/kwongtn/rosak_firebase/assets/111267945/1ac0215c-473e-45db-af87-2fa440ab5315)
 
 </details>
 
@@ -325,7 +325,7 @@ Locations:
 - The trailer cars (T) would follow exactly the EMU set number.
 - So if we see a C car numbering, we use the formulae just like Class 92. But if it is T, you can read the set number immediately from the last two digits.
 
-- Trivia:
+#### Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
 2. For Class 83, 15 of the 22 units are alive. And you guessed it, why no 82? They all perished or were abandoned due to winding of the manufacturer. Class 82 was very glorious, regarded as one of the most reliable fleet...
 
