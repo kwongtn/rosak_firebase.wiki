@@ -279,6 +279,10 @@ As of 2024, all rolling stock use the C, T and M convention.
 - Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
 
+### Gallery
+
+EMU13
+
 ## ETS
 - The Class 91s and 93s serve the line as of 2024.
 - They follow the exact same numbering system as the Class 92s.
