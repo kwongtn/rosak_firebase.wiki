@@ -281,7 +281,7 @@ As of 2024, all rolling stock use the C, T and M convention.
 
 ### Gallery
 ![IMG_9218](https://github.com/kwongtn/rosak_firebase/assets/111267945/df58ed57-4bc2-445f-a2f3-32650fe1a582)
-EMU13
+- EMU13
 
 ## ETS
 - The Class 91s and 93s serve the line as of 2024.
