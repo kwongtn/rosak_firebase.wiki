@@ -139,7 +139,7 @@ The 3 digits are immediately the set number. Here it's set 227.
 <details><summary>Interior: next to doors</summary>
 
 ![IMG_7404](https://github.com/kwongtn/rosak_firebase/assets/111267945/fb5a51a6-26cc-43f1-b8dd-26f9ddbb14b5)
-![IMG_2288](https://github.com/kwongtn/rosak_firebase/assets/111267945/62a90cef-aad4-4db6-a141-c41e4a50bad8)
+![IMG_2288](https://github.com/kwongtn/rosak_firebase/assets/111267945/5ac19121-a1e1-483d-88ca-6d1f35e9d0b2)
 
 </details>
 
