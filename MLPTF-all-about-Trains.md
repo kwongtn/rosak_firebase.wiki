@@ -330,7 +330,7 @@ You get SCS20.
 You get SCS21.
 </details>
 
-### Classes 81 and 83 (under construction)
+### Classes 81 and 83
 - These are the "heritage" locomotives still in use.
 - If you see the EMUXX labels, you already got the set number yay!
 - If you see an alphabet followed by 4 digits, read the following:
