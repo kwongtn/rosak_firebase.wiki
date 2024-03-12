@@ -32,7 +32,7 @@ Locations:
 
 <details><summary>interior: right side at each ends of a car</summary>
 
-![IMG_0326](https://github.com/kwongtn/rosak_firebase/assets/111267945/d23bcf41-f289-4f2f-9b9a-0631e435b797)
+![IMG_0326](https://github.com/kwongtn/rosak_firebase/assets/111267945/24c49144-859f-43ff-a826-51cc071279a3)
 
 </details>
 <details><summary>interior: labels at wheelchair bays or intercom</summary>
