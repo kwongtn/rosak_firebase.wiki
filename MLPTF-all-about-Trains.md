@@ -291,10 +291,23 @@ As of 2024, all rolling stock use the C, T and M convention.
 - Example: C9106 would give you Class 91, ETS 103. T9330 would give ETS 215.
 - Why 1 and 2 instead of 91 and 93? We don't have the answer but we can tell you that the 1XX denote Class 91, while the 2XX denote Class 93.
 
-- Miscellaneous
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: Lower side of each car (at a corner)</summary>
+
+![IMG_4611 copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/e89f72b0-15ce-4de3-bfb3-419b8674d97b)
+
+</details>
+
+### Miscellaneous
 1. Numbers for intermediate to advanced spotters:
 - 5 Class 91 trains supplied by Hyundai Rotem. ETS 101 to ETS 105.
 - 19 Class 93 trains. First 10 (ETS 201 to ETS 210) would be the first batch which do not have business class seats retrofitted, in a white livery. The remaining 9 (ETS 211 to ETS 219) would be the second batch, donning a red livery.
+
+
+### Gallery
+
 
 ## Locomotives
 - Historic locomotives are unfortunately not possible to be tracked. However, current locomotives under our radar would be the Class 19, 23, 24, 25, 26 (Blue Tiger), and 29.
