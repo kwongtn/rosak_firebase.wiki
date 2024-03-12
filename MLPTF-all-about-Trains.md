@@ -285,6 +285,10 @@ You get BNG4112.
 
 </details>
 
+### Gallery
+![IMG_8897](https://github.com/kwongtn/rosak_firebase/assets/111267945/580df343-4546-4db0-9ad4-dec30fd26c37)
+BNG4108 as Prasarana Lestari 2030 and SDG ambassador.
+
 # KTMB (under construction)
 Most rolling stock have about 4 to 5 digits to be interpreted. However, certain numberings may be a little more complicated. But we're here to help! Also, please familiar yourselves with the letters C, T, and M. They mean cab, trailer and motor respectively.
 
@@ -314,8 +318,11 @@ As of 2024, all rolling stock use the C, T and M convention.
 
 - Trivia:
 1. For Class 81, only EMU05 and EMU13 are in active service at present. EMU05 has a mostly yellow and blue appearance, while EMU13 would be in yellow and dark grey.
+2. For Class 83, 15 of the 22 units are alive. And you guessed it, why no 82? They all perished or were abandoned due to winding of the manufacturer. Class 82 was very glorious, regarded as one of the most reliable fleet...
 
 ### Gallery
+![IMG_5791](https://github.com/kwongtn/rosak_firebase/assets/111267945/7e143f97-f619-4887-99bf-137ca5711849)
+- EMU05
 ![IMG_9218](https://github.com/kwongtn/rosak_firebase/assets/111267945/df58ed57-4bc2-445f-a2f3-32650fe1a582)
 - EMU13
 
