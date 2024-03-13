@@ -293,7 +293,9 @@ BNG4108 as Prasarana Lestari 2030 and SDG ambassador.
 Most rolling stock have about 4 to 5 digits to be interpreted. However, certain numberings may be a little more complicated. But we're here to help! Also, please familiar yourselves with the letters C, T, and M. They mean cab, trailer and motor respectively.
 
 ## Komuter
-As of 2024, all rolling stock use the C, T and M convention.
+- This applies to both Komuter and Komuter Utara.
+- As of 2024, all rolling stock use the C, T and M convention.
+
 ### Class 92
 - If you see SCSXX, you already got the set, congratulations!
 - If you see stuff in the format of an alphabet and 4 digits (e.g. T92xx), then please read the following: (don't worry, take your time to digest!)
@@ -438,6 +440,7 @@ This gives you ETS 213.
 - Class 93 variants. Generation 2 ETS 213 (left) vs Generation 1 ETS 204 (right).
 
 ## Locomotives (under construction)
+- These vehicles would be used in the various services in the east and south (such as Ekspres Selatan or Ekspres Rakyat Timuran) or for freight
 - Historic locomotives are unfortunately not possible to be tracked. However, current locomotives under our radar would be the Class 19, 23, 24, 25, 26 (Blue Tiger), and 29.
 - 5 digits system. The first two digits denote the class number. The final three would land you the unique set number. For records purposes, we read all 5 digits. eg: 26114 denotes Class 26, Set 114, but we read it as 26114 for convenience.
 
