@@ -447,6 +447,29 @@ This gives you ETS 213.
 Trivia:
 - Each locomotive may have a unique nickname (except Class 19), usually seen together with the number plate at the cab or by the side.
 
+### Where do I find them?
+
+Locations:
+<details><summary>Exterior: Cab</summary>
+
+![IMG_5395](https://github.com/kwongtn/rosak_firebase/assets/111267945/119d643c-f462-4aa4-9ed1-327bde38a495)
+
+Class 23
+
+</details>
+
+<details><summary>Exterior: Side of locomotive</summary>
+
+![IMG_5370](https://github.com/kwongtn/rosak_firebase/assets/111267945/114e4f1e-03d7-48a3-af1a-cc31e50745fb)
+![IMG_5373](https://github.com/kwongtn/rosak_firebase/assets/111267945/8bc04f97-102d-45e4-b77b-ab5a23789e80)
+
+Class 23
+
+</details>
+
+### Gallery
+
+
 ## Intercity (East Coast and South) (under construction)
 In this section, it would have locomotives haul the various passenger wagons. However, this classification is due to the presence of DMU rolling stock.
 - Diesel Multiple Units (DMUs) currently only run services between Gemas and Tumpat.
