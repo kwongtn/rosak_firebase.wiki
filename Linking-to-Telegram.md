@@ -1,6 +1,6 @@
 TranSPOT allows spotting using telegram, with our friendly bot -- MLPTF TransBOT.
 
-1. To start, find our bot [here](https://t.me/mlptf_transbot_kwongtn_bot) and send `/start`. The bot should not respond.
+1. To start, find our bot [here](https://t.me/mlptf_transbot) and send `/start`. The bot should not respond.
 
 2. Then, go to [TranSPOT Site](https://community.mlptf.org.my/spotting) and open the profile panel.
 <details>
