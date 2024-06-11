@@ -58,6 +58,14 @@ Number assigned to each category:
 - 4-coach Metro 300: 72 to 85, 92 to 99, 24 to 35
 - 4-coach Married: 87 to 91
 
+####Birds
+- Did you know that most 4-car ART 200 (first generation 4-car) trains used to have bird nicknames engraved by the ends of the trains below their numbers?
+<details><summary>Set 59: Bangau Hitam</summary>
+
+![photo_6242406267050113569_y](https://github.com/kwongtn/rosak_firebase/assets/111267945/11a1fa2a-75b1-4ff4-b280-5f532951fdfe)
+
+</details>
+
 ### Gallery
 ![IMG_8357](https://github.com/kwongtn/rosak_firebase/assets/111267945/4e12b027-4d86-4f8c-a9e3-6307a0452aff)
 
