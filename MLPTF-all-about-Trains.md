@@ -105,16 +105,11 @@ The 3 digits are immediately the set number. Here it's set 146.
 ### Miscellaneous
 
 Numbers for intermediate to advanced spotters.
-Current external liveries:
-- 107 - LOHAS 2022 Run by Taiwan Excellence
-- 124 - MPK 2022 (blue with robot)
-- 128 - Carhartt (TRX)
-- 134 - Pembangunan Nasional 2020
-- 140 - Red Bull
-- 144 - MAHA 2022
-- 149 - Manipal International University College
-- 150 - Minyak Sawit Malaysia
-- 154 - Samsung Galaxy S24
+Current external liveries (April 2026):
+- 113 - Biore
+- 116 - Etiqa Car Insurance Interior
+- 143 - OUM Interior
+- 146 - Astro
 
 ### Gallery
 ![IMG_4919](https://github.com/kwongtn/rosak_firebase/assets/111267945/36c82b91-2c8c-45f1-8788-3d7a05f52321)
@@ -154,9 +149,13 @@ The 3 digits are immediately the set number. Here it's set 227.
 ### Miscellaneous
 
 Numbers for intermediate to advanced spotters.
-Current sets with advertisements:
-- 202 - Interior: Usanita Mall and their branch of Amber
-- 204 - Livery and Interior: Samsung Galaxy S24
+Current sets with advertisements (April 2026):
+- 210 - ASEAN
+- 217 - Coway
+- 218 - KBS Rakan Muda
+- 219 - KL48
+- 221 - Astro
+- 248 - Jalur Gemilang
 
 ### Gallery
 ![IMG_3099 - copy](https://github.com/kwongtn/rosak_firebase/assets/111267945/54712a7b-5505-4a3c-b056-114eb6758acc)
